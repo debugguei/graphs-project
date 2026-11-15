@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <a href="README.en.md">🇺🇸 Read in English</a> &nbsp;|&nbsp; <a href="README.pt-BR.md">🇧🇷 Ler em Português</a>
+  <a href="README-en.md">🇺🇸 Read in English</a> &nbsp;|&nbsp; <a href="README-pt.md">🇧🇷 Ler em Português</a>
 </p>
 
 ---
