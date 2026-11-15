@@ -1,0 +1,44 @@
+# Diretórios de compilação
+build/
+cmake-build-*/
+out/
+bin/
+
+# Arquivos gerados pelo CMake
+CMakeCache.txt
+CMakeFiles/
+CMakeScripts/
+Makefile
+cmake_install.cmake
+install_manifest.txt
+compile_commands.json
+CTestTestfile.cmake
+_deps/
+
+# Arquivos compilados (Objetos, Bibliotecas e Executáveis)
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.dylib
+*.a
+*.lib
+*.out
+*.pdb
+
+# Configurações de IDEs (CLion, Visual Studio, VS Code, etc)
+.idea/
+.vs/
+.vscode/
+*.user
+*.suo
+
+# Arquivos do sistema operacional
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
