@@ -53,8 +53,3 @@ g++ -std=c++17 main.cpp analysis.cpp -o network
 
 ![C++](https://img.shields.io/badge/C%2B%2B-17-00599C?logo=cplusplus&logoColor=white)
 ![No STL containers](https://img.shields.io/badge/STL%20containers-none-lightgrey)
-
-## Author · Autora
-
-Rafaela Castro — Computer Engineering · Engenharia da Computação
-"# graphs-project" 
