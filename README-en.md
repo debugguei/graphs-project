@@ -69,4 +69,4 @@ g++ -std=c++17 main.cpp analysis.cpp -o network
 
 ## Author
 
-Rafaela Castro — Computer Engineering
+Rafaela - Computer Engineering
